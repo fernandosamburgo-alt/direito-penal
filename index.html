@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Direito Penal — guia visual</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f8;--card:#fff;--ink:#17222e;--mut:#5a6876;--line:#d5dde5;--ok:#0f7a5c;--okb:#dff3ec;--no:#b3261e;--nob:#fbe4e2;--ac:#1f5fa8;--acb:#e1ecf9;--am:#8a5a00;--amb:#fbefd3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161d;--card:#18212b;--ink:#e8eef4;--mut:#9aa8b6;--line:#2c3947;--ok:#5fd0a8;--okb:#12362b;--no:#ff8f86;--nob:#3b1b19;--ac:#7db4f2;--acb:#16293f;--am:#f0c060;--amb:#3a2c0b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10161d;--card:#18212b;--ink:#e8eef4;--mut:#9aa8b6;--line:#2c3947;--ok:#5fd0a8;--okb:#12362b;--no:#ff8f86;--nob:#3b1b19;--ac:#7db4f2;--acb:#16293f;--am:#f0c060;--amb:#3a2c0b;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:99px;font-size:14px;font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--acb);outline:2px solid var(--ac)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+header h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:12px 0 6px;font-weight:800}
+header p{color:var(--mut);margin:0 0 8px}
+section{margin-top:36px}
+h2{font-size:24px;margin:0 0 4px;font-weight:800}
+.q{color:var(--mut);margin:0 0 14px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.c b{display:block;margin-bottom:2px}
+.ok{background:var(--okb);border-color:var(--ok)}.no{background:var(--nob);border-color:var(--no)}.ac{background:var(--acb);border-color:var(--ac)}.am{background:var(--amb);border-color:var(--am)}
+.tag{display:inline-block;font-weight:800;font-size:13px;margin-bottom:4px}
+.ok .tag{color:var(--ok)}.no .tag{color:var(--no)}.ac .tag{color:var(--ac)}.am .tag{color:var(--am)}
+.tip{border-left:4px solid var(--am);background:var(--amb);padding:8px 12px;border-radius:0 8px 8px 0;margin:12px 0;font-size:15px}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--ink);font-family:inherit}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px;background:var(--card);font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--acb)}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--ac);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 12px}
+button:hover{background:var(--acb)}button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+input[type=date]{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.flow{display:grid;gap:8px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.step>span{width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--card);display:grid;place-items:center;font-weight:800;margin-top:6px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+details summary{cursor:pointer;font-weight:700}
+.res{margin-top:10px;font-weight:700;min-height:26px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+.opt.right{background:var(--okb);border-color:var(--ok)}.opt.wrong{background:var(--nob);border-color:var(--no)}
+</style>
+</head>
+<body>
+<nav>
+<a href="#tempo">Tempo</a><a href="#espaco">Espaço</a><a href="#prazos">Prazos</a><a href="#pessoas">Pessoas</a><a href="#conflito">Conflito de normas</a><a href="#quiz">Quiz</a>
+</nav>
+<main>
+<header>
+<h1>Direito Penal: Sistema e Teoria da Norma Penal</h1>
+<p>Cada bloco responde uma pergunta. Entenda a pergunta, depois decore o artigo.</p>
+</header>
+
+<section id="tempo">
+<h2>1. Tempo: qual lei vale?</h2>
+<p class="q">O fato ocorreu sob a lei A; o julgamento é sob a lei B. Regra: lei nova só volta no tempo se for melhor para o réu (CF, art. 5º, XL).</p>
+<div class="wrap"><svg viewBox="0 0 720 150" role="img" aria-label="Linha do tempo: fato, lei nova, sentença">
+<line x1="30" y1="80" x2="690" y2="80" stroke="currentColor" stroke-width="3" opacity=".4"/>
+<circle cx="120" cy="80" r="10" fill="#1f5fa8"/><text x="120" y="115" text-anchor="middle" font-size="15" font-weight="700">Fato</text><text x="120" y="133" text-anchor="middle" font-size="12">lei antiga</text>
+<circle cx="360" cy="80" r="10" fill="#8a5a00"/><text x="360" y="115" text-anchor="middle" font-size="15" font-weight="700">Lei nova</text>
+<circle cx="600" cy="80" r="10" fill="#0f7a5c"/><text x="600" y="115" text-anchor="middle" font-size="15" font-weight="700">Sentença</text>
+<path d="M350 62 C300 15 190 15 130 62" fill="none" stroke="#0f7a5c" stroke-width="3"/><polygon points="126,66 138,60 132,52" fill="#0f7a5c"/>
+<text x="240" y="26" text-anchor="middle" font-size="13" font-weight="700">se melhor: RETROAGE</text>
+<path d="M130 94 C190 140 300 140 350 100" fill="none" stroke="none"/>
+</svg></div>
+<div class="grid">
+<div class="c ok"><span class="tag">VOLTA ✔ Abolitio criminis</span>Lei nova deixa de considerar crime. Retroage sempre, até com trânsito em julgado. Cessam efeitos penais; indenização civil fica. (art. 2º, caput; 107, III)</div>
+<div class="c ok"><span class="tag">VOLTA ✔ Novatio in mellius</span>Continua crime, mas melhora a situação. Retroage, até após trânsito em julgado. (art. 2º, p. único)</div>
+<div class="c no"><span class="tag">NÃO VOLTA ✘ Novatio in pejus</span>Agrava pena ou dificulta benefício. Vale a lei antiga (ultratividade).</div>
+<div class="c no"><span class="tag">NÃO VOLTA ✘ Novatio incriminadora</span>Cria crime novo. Só alcança fatos posteriores.</div>
+</div>
+<div class="tip"><b>Macete:</b> lei nova boa volta ao passado (retroatividade). Lei antiga boa fica para o fato da época (ultratividade). Extra-atividade = gênero dos dois.</div>
+<div class="grid">
+<div class="c ac"><b>Continuidade normativo-típica</b>Artigo revogado, mas a conduta migrou para outro tipo = não é abolitio. Ex.: art. 214 passou ao estupro (art. 213).</div>
+<div class="c ac"><b>Lei intermediária</b>Fato → intermediária → sentença. Se for a mais benéfica, aplica-se. Retroage ao fato e é ultrativa para a sentença.</div>
+<div class="c ac"><b>Lex tertia (vedada)</b>O juiz não mistura partes de duas leis. Aplica uma inteira. Súm. 501 STJ. Súm. 611 STF: execução aplica a lei mais benigna.</div>
+<div class="c am"><b>Lei temporária / excepcional (art. 3º)</b>Mesmo vencida, continua valendo para fatos praticados durante sua vigência.</div>
+</div>
+
+<h2 style="margin-top:24px">Tempo × lugar do crime</h2>
+<div class="grid">
+<div class="c ac"><span class="tag">TEMPO = ATIVIDADE (art. 4º)</span>Vale o momento da ação ou omissão, mesmo que o resultado venha depois. Ex.: 17 anos e 11 meses na conduta, vítima morre aos 18 = menor (ECA).</div>
+<div class="c ac"><span class="tag">LUGAR = UBIQUIDADE (art. 6º)</span>Vale onde houve a conduta (em parte) ou onde o resultado ocorreu ou deveria ocorrer.</div>
+</div>
+<div class="tip"><b>LUTA:</b> Lugar/Ubiquidade, Tempo/Atividade. Crime permanente: lei mais grave vale se entrar em vigor antes de cessar a permanência (Súm. 711 STF).</div>
+</section>
+
+<section id="espaco">
+<h2>2. Espaço: o Brasil pode punir?</h2>
+<p class="q">Regra: territorialidade (art. 5º). Exceção: extraterritorialidade (art. 7º).</p>
+<div class="grid">
+<div class="c ok"><b>É território brasileiro</b>Solo, águas interiores, mar territorial (12 milhas), espaço aéreo. Navio/avião público brasileiro em qualquer lugar. Privado brasileiro em alto-mar. Estrangeiro privado no Brasil.</div>
+<div class="c no"><b>Embaixada NÃO é território estrangeiro</b>A sede é inviolável, mas a imunidade é da pessoa, não do terreno.</div>
+</div>
+<h3>Extraterritorialidade: três degraus</h3>
+<div class="wrap"><svg viewBox="0 0 720 210" role="img" aria-label="Escada de exigências da extraterritorialidade">
+<rect x="20" y="140" width="210" height="55" rx="8" fill="#0f7a5c"/><text x="125" y="164" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" style="fill:#fff">Incondicionada</text><text x="125" y="184" text-anchor="middle" font-size="12" style="fill:#fff">0 condições (art. 7º, I)</text>
+<rect x="255" y="85" width="210" height="110" rx="8" fill="#8a5a00"/><text x="360" y="112" text-anchor="middle" font-size="15" font-weight="700" style="fill:#fff">Condicionada</text><text x="360" y="132" text-anchor="middle" font-size="12" style="fill:#fff">5 condições do §2º</text>
+<rect x="490" y="30" width="210" height="165" rx="8" fill="#b3261e"/><text x="595" y="58" text-anchor="middle" font-size="15" font-weight="700" style="fill:#fff">Hipercondicionada</text><text x="595" y="78" text-anchor="middle" font-size="12" style="fill:#fff">as 5 + extradição não</text><text x="595" y="94" text-anchor="middle" font-size="12" style="fill:#fff">pedida/negada + requisição</text><text x="595" y="110" text-anchor="middle" font-size="12" style="fill:#fff">do Min. da Justiça (§3º)</text>
+</svg></div>
+<div class="grid">
+<div class="c ok"><span class="tag">Incondicionada</span>Contra a vida/liberdade do Presidente; patrimônio ou fé pública de entes públicos; administração pública por quem a serve; genocídio (agente brasileiro ou domiciliado). Vale mesmo se absolvido fora.</div>
+<div class="c am"><span class="tag">Condicionada</span>Tratado obriga a reprimir; crime por brasileiro; aeronave/embarcação brasileira privada no exterior, se lá não julgado.</div>
+<div class="c no"><span class="tag">Hipercondicionada</span>Estrangeiro contra brasileiro fora do Brasil, fora dos casos anteriores.</div>
+</div>
+<details><summary>As 5 condições do §2º (toque para abrir)</summary>
+<ol><li>Entrar no território nacional</li><li>Fato punível também no país onde ocorreu (dupla tipicidade)</li><li>Crime que admite extradição</li><li>Não absolvido nem cumpriu pena no exterior</li><li>Não perdoado nem punibilidade extinta pela lei mais favorável</li></ol></details>
+<p><b>Art. 8º:</b> pena igual no exterior é descontada; pena diversa atenua a brasileira. <b>Art. 9º:</b> sentença estrangeira precisa de homologação do STJ.</p>
+</section>
+
+<section id="prazos">
+<h2>3. Prazos: a pegadinha clássica</h2>
+<div class="wrap"><table>
+<tr><th></th><th>Penal (CP, art. 10)</th><th>Processual (CPP, art. 798)</th></tr>
+<tr><td><b>Dia inicial</b></td><td>Inclui</td><td>Exclui; começa no 1º dia útil seguinte</td></tr>
+<tr><td><b>Fim em dia não útil</b></td><td>Não prorroga</td><td>Prorroga para o 1º dia útil</td></tr>
+<tr><td><b>Usado em</b></td><td>Prescrição, decadência</td><td>Recursos, manifestações</td></tr>
+</table></div>
+<div class="tip"><b>Fórmula penal:</b> data inicial + prazo = "aniversário"; o último dia é a véspera. Se o mês não tem o dia (31/08 + 6 meses), o aniversário é o último dia do mês.</div>
+<div class="c ac">
+<b>Calculadora: decadência de 6 meses (art. 103)</b>
+<p style="margin:4px 0 8px">Data em que a vítima soube quem é o autor:</p>
+<input type="date" id="d" value="2026-10-15" aria-label="Data inicial">
+<button id="calc">Calcular</button>
+<div class="res" id="out" aria-live="polite"></div>
+</div>
+<h3>Ação penal</h3>
+<div class="grid">
+<div class="c ok"><span class="tag">Pública incondicionada</span>MP denuncia sem depender da vítima. Homicídio, roubo.</div>
+<div class="c am"><span class="tag">Pública condicionada</span>MP, mas com representação (ameaça, art. 147) ou requisição do Min. da Justiça (honra do Presidente).</div>
+<div class="c ac"><span class="tag">Privada</span>Vítima, por queixa. Calúnia, difamação, injúria. Decadência de 6 meses.</div>
+</div>
+<p><b>Prescrição:</b> art. 109 (prazo pela pena máxima), art. 111, I (conta da consumação, não do art. 4º), art. 117 (causas interruptivas: sempre conferir).</p>
+</section>
+
+<section id="pessoas">
+<h2>4. Pessoas: imunidades e saída do país</h2>
+<div class="grid">
+<div class="c ac"><b>Diplomata</b>Imunidade de jurisdição penal. Renúncia só pelo Estado acreditante, de forma expressa. Imunidade é pessoal: coautor sem imunidade responde aqui.</div>
+<div class="c ac"><b>Cônsul</b>Só por atos da função consular.</div>
+<div class="c ac"><b>Parlamentar (CF, art. 53)</b>Material: opiniões, palavras e votos com nexo ao mandato. Formal: sem prisão, salvo flagrante inafiançável (autos à Casa em 24h; sustação em 45 dias).</div>
+<div class="c ac"><b>Vereador</b>Só imunidade material, no exercício do mandato e no Município. Sem imunidade formal.</div>
+</div>
+<div class="wrap" style="margin-top:12px"><table>
+<tr><th>Medida</th><th>Quando</th></tr>
+<tr><td><b>Extradição</b></td><td>Cooperação por crime no exterior. STF examina; Presidente decide. Nato nunca; naturalizado só em crime anterior à naturalização ou tráfico de drogas. Nunca por crime político.</td></tr>
+<tr><td><b>Deportação</b></td><td>Irregularidade migratória. Não é crime (Polícia Federal).</td></tr>
+<tr><td><b>Expulsão</b></td><td>Ligada à prática de crime; impede reingresso por prazo.</td></tr>
+</table></div>
+</section>
+
+<section id="conflito">
+<h2>5. Conflito aparente de normas</h2>
+<p class="q">Um fato, várias normas, só uma vale (evita bis in idem). Pressupostos: unidade de fato, pluralidade de normas, vigência simultânea. Não é concurso de crimes.</p>
+<p><b>Siga a ordem na prova:</b></p>
+<div class="flow">
+<div class="step"><span>1</span><div class="c ac"><b>Especialidade</b> (abstrato): uma norma tem todos os elementos da outra + um elemento especial? O especial vence, mesmo se mais brando.<br>Ex.: homicídio → infanticídio (mãe, estado puerperal). Furto → peculato.</div></div>
+<div class="step"><span>2</span><div class="c am"><b>Subsidiariedade</b> (concreto): "soldado de reserva". Só entra se o crime mais grave não incidir.<br>Ex.: art. 132 só se não for tentativa de homicídio. Expressa (no texto) ou tácita (ameaça dentro do roubo).</div></div>
+<div class="step"><span>3</span><div class="c ok"><b>Consunção</b> (concreto): crime-fim absorve crime-meio, se houver dependência. A pena maior não decide.<br>Ex.: lesões absorvidas pelo homicídio; Súm. 17 STJ (falso absorvido pelo estelionato se se esgota nele).</div></div>
+<div class="step"><span>4</span><div class="c no"><b>Alternatividade</b>: tipo misto com vários verbos. Alternativo = um crime (tráfico: importar + guardar + vender a mesma droga). Cumulativo = crimes distintos (art. 244).</div></div>
+</div>
+<h3>Consunção: quatro formas</h3>
+<div class="grid">
+<div class="c"><b>Crime progressivo</b>Dolo grave desde o início. Quer matar, dá facadas: responde por homicídio.</div>
+<div class="c"><b>Progressão criminosa</b>O dolo muda no meio. Queria lesionar, decide matar: homicídio.</div>
+<div class="c"><b>Ante factum</b>Meio necessário antes. Violar domicílio para furtar.</div>
+<div class="c"><b>Post factum</b>Exaurimento depois. Vender a coisa furtada, sem nova lesão.</div>
+</div>
+<div class="tip"><b>Erros clássicos:</b> especialidade não depende do caso concreto; a norma especial não precisa ser mais grave; porte de arma só é absorvido se usado exclusivamente naquele crime; subsidiariedade ≠ alternatividade.</div>
+</section>
+
+<section id="quiz">
+<h2>6. Quiz: teste-se</h2>
+<div id="qz"></div>
+<div class="res" id="score"></div>
+</section>
+</main>
+<script>
+(function(){
+var out=document.getElementById("out");
+function pad(n){return String(n).padStart(2,"0")}
+function fmt(d){return pad(d.getUTCDate())+"/"+pad(d.getUTCMonth()+1)+"/"+d.getUTCFullYear()}
+document.getElementById("calc").addEventListener("click",function(){
+var v=document.getElementById("d").value;
+if(!v){out.textContent="Escolha uma data.";return}
+var p=v.split("-").map(Number),y=p[0],m=p[1]-1+6,day=p[2];
+var last=new Date(Date.UTC(y,m+1,0)).getUTCDate();
+var anniv=new Date(Date.UTC(y,m,Math.min(day,last)));
+var fim=new Date(anniv.getTime()-86400000);
+var dow=["domingo","segunda","terça","quarta","quinta","sexta","sábado"][fim.getUTCDay()];
+out.textContent="Último dia para a queixa: "+fmt(fim)+" ("+dow+"). Não prorroga, mesmo se for dia não útil.";
+});
+var Q=[
+["Qual teoria define o TEMPO do crime?",["Ubiquidade","Atividade","Resultado"],1,"Art. 4º: atividade. Ubiquidade é para o lugar."],
+["Lei nova cria qualificadora. O que acontece com fatos anteriores?",["Retroage","Não retroage","Retroage só sem trânsito em julgado"],1,"Novatio in pejus não retroage."],
+["Prazo penal cuja última data cai no domingo:",["Prorroga para segunda","Não prorroga","Reinicia"],1,"Art. 10 CP: improrrogável."],
+["Quantas condições tem a extraterritorialidade hipercondicionada?",["5","5 + extradição não pedida/negada + requisição do Min. da Justiça","Nenhuma"],1,"Art. 7º, §3º."],
+["Norma especial prevalece sobre a geral. A comparação é feita:",["No caso concreto","Em abstrato, entre os tipos","Pela pena maior"],1,"Especialidade é abstrata."],
+["Queria lesionar, mas durante a execução decidiu matar. Isso é:",["Crime progressivo","Progressão criminosa","Concurso formal"],1,"O dolo mudou no meio: progressão criminosa."]
+];
+var qz=document.getElementById("qz"),sc=document.getElementById("score"),pts=0,done=0;
+Q.forEach(function(q,i){
+var box=document.createElement("div");box.className="c";box.style.marginBottom="10px";
+var h=document.createElement("b");h.textContent=(i+1)+". "+q[0];box.appendChild(h);
+var fb=document.createElement("div");fb.style.marginTop="6px";
+q[1].forEach(function(t,j){
+var b=document.createElement("button");b.className="opt";b.textContent=t;
+b.addEventListener("click",function(){
+if(box.dataset.done)return;box.dataset.done="1";done++;
+var bs=box.querySelectorAll(".opt");bs[q[2]].classList.add("right");
+if(j===q[2]){pts++;fb.textContent="Certo. "+q[3]}else{b.classList.add("wrong");fb.textContent="Errado. "+q[3]}
+sc.textContent="Acertos: "+pts+" de "+done+" respondidas ("+Q.length+" no total)";
+});
+box.appendChild(b);
+});
+box.appendChild(fb);qz.appendChild(box);
+});
+})();
+</script>
+</body>
+</html>
